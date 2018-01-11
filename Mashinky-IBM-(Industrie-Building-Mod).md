@@ -1,7 +1,7 @@
 ![](https://github.com/StolleJay/Mashinky_IBM/blob/master/preview.jpg)
 
 ### Download
-[IBM v0.1.0](https://github.com/StolleJay/Mashinky_IBM/blob/master/IBM.zip) (GitHub)
+[IBM v0.1.1](https://github.com/StolleJay/Mashinky_IBM/blob/master/IBM.zip) (GitHub)
 
 ## Need to know
 Currently there are not all Industries enabled because not all Industries are implement into the Game. I will Update the Mod if one or more Industries are fully implemented!

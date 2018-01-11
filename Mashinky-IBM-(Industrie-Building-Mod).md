@@ -20,6 +20,8 @@ All Building Upgrades cost the same as the whole Building.
 ***
 
 ### Changelog
+**Version 0.1.1 (11.01.2018):**
+Fixed Bug where all Output / Inputs of the Extensions shown twice
 **Version 0.1.0 (11.01.2018):**
 - IBM First Release
 - 7 Industries Buildable

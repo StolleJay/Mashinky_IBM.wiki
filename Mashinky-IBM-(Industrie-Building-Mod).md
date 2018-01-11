@@ -17,6 +17,9 @@ Copy the "building_types.xml" into the "..\Steam\steamapps\common\Mashinky\media
 Thats it.
 Have fun ;)
 
+## Known Bugs
+All Building Upgrades cost the same as the whole Building.
+
 ***
 
 ### Changelog

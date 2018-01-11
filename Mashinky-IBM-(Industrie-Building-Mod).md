@@ -1,8 +1,7 @@
 ![](https://github.com/StolleJay/Mashinky_IBM/blob/master/preview.jpg)
 
 ### Download
-[IBM v0.1.0](https://github.com/StolleJay/Mashinky_IBM/blob/master/Mashinky_IBM_v0.1.0.rar) (GitHub), 
-[IBM v0.1.0](https://github.com/StolleJay/Mashinky_IBM/raw/master/Mashinky_IBM_v0.1.0.rar) (Direct)
+[IBM v0.1.0](https://github.com/StolleJay/Mashinky_IBM/blob/master/IBM.zip) (GitHub)
 
 ## Need to know
 Currently there are not all Industries enabled because not all Industries are implement into the Game. I will Update the Mod if one or more Industries are fully implemented!
@@ -10,9 +9,7 @@ Currently there are not all Industries enabled because not all Industries are im
 Also you cant currently not Demolish your Placed Industries so be sure you want to Place it where you want!
 
 ## How to Install
-Copy the "building_types.xml" into the "..\Steam\steamapps\common\Mashinky\media\config" Folder and Replace it.
-
-**DONT FORGET** to make a Backup of the Original .XML so you can Restore it if you get some errors!
+Copy the "IBM.zip" into the "..\Steam\steamapps\common\Mashinky\media" Folder. (Dont extract it!)
 
 Thats it.
 Have fun ;)

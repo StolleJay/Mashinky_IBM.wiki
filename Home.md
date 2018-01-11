@@ -1,0 +1,1 @@
+![](https://github.com/StolleJay/Mashinky_IBM/blob/master/preview.jpg)

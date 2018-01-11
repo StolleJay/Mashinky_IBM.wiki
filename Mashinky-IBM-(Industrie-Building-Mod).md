@@ -1,7 +1,7 @@
 ![](https://github.com/StolleJay/Mashinky_IBM/blob/master/preview.jpg)
 
 ### Download
-[IBM v0.1.1](https://github.com/StolleJay/Mashinky_IBM/blob/master/IBM.zip) (GitHub)
+[IBM v0.1.2](https://github.com/StolleJay/Mashinky_IBM/blob/master/IBM.zip) (GitHub)
 
 ## Need to know
 Currently there are not all Industries enabled because not all Industries are implement into the Game. I will Update the Mod if one or more Industries are fully implemented!
@@ -22,6 +22,10 @@ All Building Upgrades cost the same as the whole Building.
 ### Changelog
 **Version 0.1.1 (11.01.2018):**
 - Fixed Bug where all Output / Inputs of the Extensions shown twice
+- Add 3rd Era Industries (10 Industries now Buildable)
+    - Oil Well
+    - Rafinery
+    - Factory
 
 **Version 0.1.0 (11.01.2018):**
 - IBM First Release

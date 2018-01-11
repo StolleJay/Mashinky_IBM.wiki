@@ -9,7 +9,7 @@ Currently there are not all Industries enabled because not all Industries are im
 Also you cant currently not Demolish your Placed Industries so be sure you want to Place it where you want!
 
 ## How to Install
-Copy the "IBM.zip" into the "..\Steam\steamapps\common\Mashinky\media" Folder. (Dont extract it!)
+Copy the "IBM.zip" into the "..\Steam\steamapps\common\Mashinky\media" Folder. **(Dont extract it!)**
 
 Thats it.
 Have fun ;)

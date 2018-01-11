@@ -1,6 +1,6 @@
 ![](https://github.com/StolleJay/Mashinky_IBM/blob/master/preview.jpg)
 
-**Download**
+### Download
 [IBM v0.1.0](https://github.com/StolleJay/Mashinky_IBM/blob/master/Mashinky_IBM_v0.1.0.rar) (GitHub), 
 [IBM v0.1.0](https://github.com/StolleJay/Mashinky_IBM/raw/master/Mashinky_IBM_v0.1.0.rar) (Direct)
 
@@ -30,3 +30,9 @@ Have fun ;)
     - Coal Mine
     - Foundry
     - Toolworks
+
+***
+
+`Copyright © 2018 by Daniel Knecht (StolleJay)`
+
+`You are not allowed to Publish this Mod on any other place on the Web without my approval.`

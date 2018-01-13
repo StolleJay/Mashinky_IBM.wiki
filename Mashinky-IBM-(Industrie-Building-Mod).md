@@ -3,6 +3,11 @@
 ### Download
 [IBM v0.1.2](https://github.com/StolleJay/Mashinky_IBM/blob/master/IBM.zip) (GitHub)
 
+# What is IBM (Industrie Building Mod)?
+IBM is a small Mod which allow you to Build all Original InGame Industries in your World (Savegame) and not only in the World Builder.
+
+***
+
 ## Need to know
 Currently there are not all Industries enabled because not all Industries are implement into the Game. I will Update the Mod if one or more Industries are fully implemented!
 

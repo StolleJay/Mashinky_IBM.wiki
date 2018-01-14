@@ -28,7 +28,7 @@ Have fun ;)
 Copy the new "IBM.zip" into the "..\Steam\steamapps\common\Mashinky\media" Folder and overwrite the old one. **(Dont extract it!)**
 
 ## Known Bugs
-All Building Upgrades cost the same as the whole Building.
+All Building Upgrades cost the same as the whole Building. To get around this us the **FBO** version of the Mod!
 
 ***
 

@@ -4,7 +4,7 @@
 [IBM v0.1.2](https://github.com/StolleJay/Mashinky_IBM/blob/master/IBM.zip) (GitHub),
 [IBM v0.1.2 _FBO](https://github.com/StolleJay/Mashinky_IBM/blob/master/FBO/IBM.zip) (GitHub)
 
-_To circumvent the Bug with the extensions temporarily, you can download the **FBO (Free Build Option)** Version of the Mod._
+_To circumvent the Bug with the extensions price temporarily, you can download the **FBO (Free Build Option)** Version of the Mod._
 
 _The FBO Version disables the Buying Price so you can Build the Industries for Free. But remember that the extensions are not free!_
 

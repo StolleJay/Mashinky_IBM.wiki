@@ -38,7 +38,7 @@ All Building Upgrades cost the same as the whole Building. To get around this us
 ***
 
 ### Changelog
-**Version 0.1.2 (11.01.2018):**
+**Version 0.1.1 (11.01.2018):**
 - Fixed Bug where all Output / Inputs of the Extensions shown twice
 - Add 3rd Era Industries (10 Industries now Buildable)
     - Oil Well

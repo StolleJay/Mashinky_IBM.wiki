@@ -1,8 +1,8 @@
 ![](https://github.com/StolleJay/Mashinky_IBM/blob/master/preview.jpg)
 
 ### Download
-[IBM v0.1.2](https://github.com/StolleJay/Mashinky_IBM/blob/master/IBM.zip) (GitHub),
-[IBM v0.1.2 _FBO](https://github.com/StolleJay/Mashinky_IBM/blob/master/FBO/IBM.zip) (GitHub)
+[IBM v0.1.1](https://github.com/StolleJay/Mashinky_IBM/blob/master/IBM.zip) (GitHub),
+[IBM v0.1.1 _FBO](https://github.com/StolleJay/Mashinky_IBM/blob/master/FBO/IBM.zip) (GitHub)
 
 _To circumvent the Bug with the extensions price temporarily, you can download the **FBO (Free Build Option)** Version of the Mod._
 

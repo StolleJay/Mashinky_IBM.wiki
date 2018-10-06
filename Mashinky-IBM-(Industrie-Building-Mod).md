@@ -1,12 +1,7 @@
 ![](https://github.com/StolleJay/Mashinky_IBM/blob/master/preview.jpg)
 
 ### Download
-[IBM v0.1.1](https://github.com/StolleJay/Mashinky_IBM/blob/master/IBM.zip) (GitHub),
-[IBM v0.1.1 _FBO](https://github.com/StolleJay/Mashinky_IBM/blob/master/FBO/IBM.zip) (GitHub)
-
-_To circumvent the Bug with the extensions price temporarily, you can download the **FBO (Free Build Option)** Version of the Mod._
-
-_The FBO Version disables the Buying Price so you can Build the Industries for Free. But remember that the extensions are not free!_
+[IBM v0.1.2](https://github.com/StolleJay/Mashinky_IBM/blob/master/IBM.zip) (GitHub)
 
 # What is IBM (Industrie Building Mod)?
 IBM is a small Mod which allow you to Build all Original InGame Industries in your World (Savegame) and not only in the World Builder.
@@ -15,8 +10,6 @@ IBM is a small Mod which allow you to Build all Original InGame Industries in yo
 
 ## Need to know
 Currently there are not all Industries enabled because not all Industries are implement into the Game. I will Update the Mod if one or more Industries are fully implemented!
-
-Also you cant currently not Demolish your Placed Industries so be sure you want to Place it where you want!
 
 ## How to Install
 Copy the "IBM.zip" into the "..\Steam\steamapps\common\Mashinky\media" Folder. **(Dont extract it!)**
@@ -38,6 +31,13 @@ All Building Upgrades cost the same as the whole Building. To get around this us
 ***
 
 ### Changelog
+**Version 0.1.2 (06.10.2018):**
+- Fixed: You can now completly Demolish Industries you have Buyed/Placed
+- Changed: FBO (Free Build Option) Mod is no longer required since you cant Build anymore Buildings that do not Cost anything anymore!
+- Add 4th Era Industries (12 Industries now Buildable)
+    - Steelworks
+    - Sand Mine
+
 **Version 0.1.1 (11.01.2018):**
 - Fixed Bug where all Output / Inputs of the Extensions shown twice
 - Add 3rd Era Industries (10 Industries now Buildable)
